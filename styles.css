@@ -1,0 +1,48 @@
+p{
+    color: red;
+    font-size: 14px;
+}
+
+.parrafo
+{
+    color: green;
+    font-size: 16px;
+}
+
+.bg
+{
+    background-color: yellow;
+}
+
+form .error
+{
+    border: solid 2px red;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+    padding: 20px;
+    gap: 10px;
+    height: auto;
+    border: 2px solid rgba(33, 49, 189, 0.637);
+    background-color: aliceblue;
+    margin-top: 20px;
+    
+}
+input, textarea, button {
+    width: 100%;
+    box-sizing: border-box; /* Para que el padding no agrande el ancho */
+}
