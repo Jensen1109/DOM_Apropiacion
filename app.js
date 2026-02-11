@@ -25,7 +25,7 @@ const cuerpo = document.querySelector('#area')
 
 
 
-// console.log(NodoElemento);
+// console.log(NodoElemento);   
 
 // // for(let i =0; i<NodoElemento ;i++)
 // // {
